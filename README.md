@@ -7,8 +7,8 @@ I'm a software developer specializing in Javascript, React, NextJS. I am driven 
 ### 🛠️ Technologies & Tools
 - **Frontend:** ReactJS, TypeScript, HTML,Tailwind CSS 
 - **Backend:**: NestJs, NodeJs
-- **Tools:** Git, GitHub, VS Code, npm, Figma
+- **Tools:** Git, Figma, Jira
 
 ### 🌱 Currently Learning
-- Prisma
+- Java
 - C#, ASP.NET
