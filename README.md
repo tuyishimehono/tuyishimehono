@@ -10,5 +10,5 @@ I'm a software developer specializing in Javascript, React, NextJS. I am driven 
 - **Tools:** Git, Figma, Jira
 
 ### 🌱 Currently Learning
-- Java
+- FastAPI
 - C#, ASP.NET
